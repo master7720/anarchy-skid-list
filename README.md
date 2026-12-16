@@ -17,15 +17,17 @@ Gonbler/AntiSonnet - Developer of gonbleware and its new rebased version called 
 
 Gretten - "creator" of luft.gold, vibe skids everything. Client is just an unholy mux of sn0w, sydney, nami, and shoreline.
 
-Koolotta - DramaAlert Dev, Abyss, and Virtue skidded 13 different clients into one.
+Doickswag2b2t - Doxed NN vladislav abdulin from novosibisk known only for blazing PK who got doxed because of that by PK
 
 Gurtex - Has weird Phobos fetish made a whole client after Phobos with almost no security and half ai coded modules.
+
+Koolotta - DramaAlert Dev, Abyss, and Virtue skidded 13 different clients into one.
 
 ThatN3RD - The developer of Memenight skidded 40 different clients into one.
 
 Bhopped - Skidded discord for HopCord and sold it to buy money for food.
 
-Heedi - Prolly the worst person on this list he has skidded so many different clients(even skidded a roblox cheat xD) cant code a single line of orignal code no one respects him in the community also a wannabe gangster(okay Matthew) coded an Autototem module that detects totems via color(WTF??) https://files.catbox.moe/wuz206.png https://files.catbox.moe/fpu4tp.webp https://files.catbox.moe/wr5fot.png and ngl heedi ur gf lowkey ugly ash 
+Heedi - Prolly the worst person on this list he has skidded so many different clients(even skidded a roblox cheat xD) cant code a single line of orignal code no one respects him in the community also a wannabe gangster(okay Matthew) coded an Autototem module that detects totems via color(WTF??) https://files.catbox.moe/wuz206.png https://files.catbox.moe/fpu4tp.webp https://files.catbox.moe/wr5fot.png and ngl heedi ur gf lowkey ugly ash
 
 Cpv - Skidded Swift base for his client and skidded the 3arthh4ck listeners into his paste polloshook He also pasted skittys rat.
 
@@ -40,7 +42,7 @@ Cocoapc911 - Oyvey/Phobos fetish lives in his moms basement and skids phobos all
 x3 - Skidded Bitcoin Core to create X3coin, and also plagiarized the Windows API to create rats (he still denies ratting to this day).
 
 # Pre 2024
- 
+
 Redd - Massive skid who requested that mmmax set up a rat and then became angry and threatened to report mmmax to the police when mmmax configured it to send to only two webhooks during testing. 😂😂😂😂 (also a fake swiper who flexes 1s).
 
 5nt - Got community service for swatting Sjnez and has been involved in multiple incidents where he's been told by his mom to "shut up" while trying to talk in voice chat. He has released around 10 versions of 5nt.rar, but it's widely known that he's not in control of the project and is essentially owned by sn0whook.
